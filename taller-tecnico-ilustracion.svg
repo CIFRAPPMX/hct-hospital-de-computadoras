@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04101f"/>
+      <stop offset="0.55" stop-color="#08263f"/>
+      <stop offset="1" stop-color="#03101d"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#67e8f9"/>
+      <stop offset="1" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="bench" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#334155"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lampCone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect x="0" y="500" width="1200" height="175" fill="#020a14"/>
+  <polygon points="0,500 1200,500 1200,675 0,675" fill="#061a2e"/>
+  <g stroke="#0e7490" stroke-opacity="0.25">
+    <line x1="0" y1="550" x2="1200" y2="550"/>
+    <line x1="0" y1="610" x2="1200" y2="610"/>
+    <line x1="200" y1="500" x2="80" y2="675"/>
+    <line x1="600" y1="500" x2="600" y2="675"/>
+    <line x1="1000" y1="500" x2="1120" y2="675"/>
+  </g>
+
+  <!-- Ventana noche -->
+  <g>
+    <rect x="880" y="55" width="265" height="210" rx="10" fill="#020617" stroke="#164e63" stroke-width="3"/>
+    <circle cx="1085" cy="105" r="24" fill="#e0f2fe"/>
+    <circle cx="1076" cy="98" r="20" fill="#020617"/>
+    <g fill="#bae6fd">
+      <circle cx="925" cy="95" r="2"/><circle cx="970" cy="130" r="2"/><circle cx="1020" cy="85" r="2"/>
+      <circle cx="935" cy="165" r="2"/><circle cx="1005" cy="170" r="2"/><circle cx="1060" cy="150" r="2"/>
+    </g>
+    <g fill="#0e7490">
+      <rect x="895" y="205" width="38" height="60"/><rect x="940" y="185" width="45" height="80"/>
+      <rect x="992" y="215" width="36" height="50"/><rect x="1035" y="195" width="48" height="70"/><rect x="1090" y="220" width="40" height="45"/>
+    </g>
+    <g fill="#facc15" opacity="0.9">
+      <rect x="905" y="220" width="6" height="6"/><rect x="955" y="205" width="6" height="6"/>
+      <rect x="1050" y="215" width="6" height="6"/><rect x="1005" y="232" width="6" height="6"/>
+    </g>
+    <line x1="1012" y1="55" x2="1012" y2="265" stroke="#164e63" stroke-width="3"/>
+  </g>
+
+  <!-- Letrero -->
+  <g>
+    <rect x="52" y="48" width="340" height="78" rx="12" fill="#020617" fill-opacity="0.75" stroke="#22d3ee" stroke-width="2"/>
+    <text x="76" y="84" font-size="27" font-weight="800" fill="#a5f3fc" letter-spacing="2">TALLER TÉCNICO</text>
+    <text x="78" y="110" font-size="14" fill="#67e8f9" letter-spacing="4">MÉXICO · REPARACIÓN</text>
+  </g>
+
+  <!-- Bandera discreta -->
+  <g>
+    <rect x="430" y="55" width="18" height="62" fill="#15803d"/>
+    <rect x="448" y="55" width="18" height="62" fill="#f8fafc"/>
+    <rect x="466" y="55" width="18" height="62" fill="#b91c1c"/>
+    <line x1="430" y1="50" x2="486" y2="50" stroke="#94a3b8" stroke-width="3"/>
+  </g>
+
+  <!-- Estantería izquierda -->
+  <g>
+    <rect x="55" y="175" width="230" height="12" fill="#155e75"/>
+    <rect x="55" y="265" width="230" height="12" fill="#155e75"/>
+    <rect x="65" y="135" width="58" height="40" rx="4" fill="#164e63"/>
+    <rect x="130" y="135" width="58" height="40" rx="4" fill="#0e7490"/>
+    <rect x="195" y="135" width="58" height="40" rx="4" fill="#164e63"/>
+    <rect x="70" y="225" width="70" height="40" rx="4" fill="#155e75"/>
+    <rect x="150" y="225" width="55" height="40" rx="4" fill="#1e3a5f"/>
+    <rect x="212" y="225" width="48" height="40" rx="4" fill="#155e75"/>
+    <g fill="#a5f3fc" font-size="9" font-weight="700">
+      <text x="78" y="159">LAPTOP</text><text x="145" y="159">PARTS</text><text x="208" y="159">SSD</text>
+    </g>
+  </g>
+
+  <!-- Tablero de herramientas -->
+  <g>
+    <rect x="330" y="160" width="420" height="205" rx="10" fill="#051e33" stroke="#155e75" stroke-width="2"/>
+    <g stroke="#22d3ee" stroke-width="5" stroke-linecap="round">
+      <line x1="375" y1="200" x2="375" y2="285"/><line x1="375" y1="200" x2="395" y2="200"/>
+      <line x1="435" y1="195" x2="435" y2="290"/><line x1="420" y1="205" x2="450" y2="205"/>
+      <line x1="500" y1="200" x2="500" y2="280"/><circle cx="500" cy="295" r="10" fill="none"/>
+      <line x1="565" y1="195" x2="565" y2="285"/><line x1="590" y1="195" x2="590" y2="285"/><line x1="565" y1="240" x2="590" y2="240"/>
+      <line x1="650" y1="200" x2="675" y2="275"/><line x1="700" y1="200" x2="675" y2="275"/>
+    </g>
+    <g fill="#facc15"><rect x="410" y="220" width="14" height="55" rx="4"/><rect x="530" y="220" width="14" height="55" rx="4"/><rect x="620" y="220" width="14" height="55" rx="4"/></g>
+    <text x="355" y="340" font-size="13" fill="#67e8f9" letter-spacing="3">HERRAMIENTAS · ORDENADAS</text>
+  </g>
+
+  <!-- Resplandor / lámpara -->
+  <polygon points="540,0 660,0 815,430 385,430" fill="url(#lampCone)"/>
+  <ellipse cx="600" cy="430" rx="330" ry="85" fill="url(#glow)"/>
+  <line x1="600" y1="0" x2="600" y2="72" stroke="#22d3ee" stroke-width="4"/>
+  <polygon points="545,72 655,72 680,112 520,112" fill="#0f172a" stroke="#22d3ee" stroke-width="2"/>
+  <rect x="535" y="102" width="130" height="10" rx="5" fill="#67e8f9"/>
+
+  <!-- Técnico -->
+  <g>
+    <!-- torso -->
+    <path d="M770 430 L790 285 Q850 260 905 285 L930 430 Z" fill="#0f2f4d"/>
+    <path d="M790 285 L850 340 L905 285 L885 270 L850 300 L815 270 Z" fill="#164e63"/>
+    <rect x="838" y="335" width="26" height="58" rx="4" fill="#22d3ee" opacity="0.85"/>
+    <!-- brazo hacia laptop -->
+    <path d="M800 305 L690 385 L720 415 L825 345 Z" fill="#12395c"/>
+    <path d="M815 330 L885 395 L915 365 L855 305 Z" fill="#12395c"/>
+    <!-- manos -->
+    <circle cx="702" cy="402" r="17" fill="#c68642"/>
+    <circle cx="902" cy="378" r="17" fill="#c68642"/>
+    <!-- destornillador en mano -->
+    <line x1="702" y1="402" x2="670" y2="378" stroke="#e2e8f0" stroke-width="5" stroke-linecap="round"/>
+    <line x1="702" y1="402" x2="722" y2="420" stroke="#facc15" stroke-width="9" stroke-linecap="round"/>
+    <!-- cabeza -->
+    <circle cx="850" cy="215" r="52" fill="#c68642"/>
+    <path d="M796 205 Q800 150 850 152 Q902 150 904 208 Q885 175 850 178 Q815 175 796 205Z" fill="#111827"/>
+    <circle cx="832" cy="218" r="4" fill="#111827"/><circle cx="868" cy="218" r="4" fill="#111827"/>
+    <path d="M835 242 Q850 252 865 242" fill="none" stroke="#111827" stroke-width="3" stroke-linecap="round"/>
+    <!-- gorra técnica -->
+    <path d="M798 192 Q850 145 902 192 L902 202 L798 202Z" fill="#0284c7"/>
+    <rect x="778" y="196" width="144" height="10" rx="5" fill="#0369a1"/>
+  </g>
+
+  <!-- Mesa -->
+  <g>
+    <polygon points="150,430 1050,430 1005,490 195,490" fill="url(#bench)"/>
+    <polygon points="195,490 1005,490 1015,655 185,655" fill="#020617"/>
+    <rect x="240" y="515" width="720" height="10" fill="#0e7490"/>
+    <g fill="#164e63"><rect x="250" y="530" width="180" height="12" rx="6"/><rect x="510" y="530" width="180" height="12" rx="6"/><rect x="770" y="530" width="180" height="12" rx="6"/></g>
+    <!-- tapete antiestático -->
+    <polygon points="380,430 790,430 760,485 410,485" fill="#083344" stroke="#22d3ee" stroke-width="2"/>
+  </g>
+
+  <!-- Laptop abierta reparándose -->
+  <g>
+    <!-- pantalla -->
+    <polygon points="480,300 650,300 665,420 465,420" fill="#020617" stroke="#67e8f9" stroke-width="3"/>
+    <polygon points="492,312 638,312 650,408 478,408" fill="url(#screen)"/>
+    <g stroke="#ecfeff" stroke-width="4" opacity="0.85" stroke-linecap="round">
+      <line x1="505" y1="330" x2="590" y2="330"/><line x1="505" y1="350" x2="620" y2="350"/>
+      <line x1="505" y1="370" x2="575" y2="370"/><line x1="505" y1="390" x2="605" y2="390"/>
+    </g>
+    <!-- base / teclado invertido -->
+    <polygon points="430,420 730,420 775,478 385,478" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/>
+    <polygon points="470,432 690,432 715,465 445,465" fill="#0f172a"/>
+    <g fill="#164e63">
+      <rect x="480" y="438" width="28" height="7"/><rect x="520" y="438" width="28" height="7"/><rect x="560" y="438" width="28" height="7"/><rect x="600" y="438" width="28" height="7"/><rect x="640" y="438" width="28" height="7"/>
+      <rect x="500" y="452" width="28" height="7"/><rect x="540" y="452" width="28" height="7"/><rect x="580" y="452" width="28" height="7"/><rect x="620" y="452" width="28" height="7"/>
+    </g>
+    <!-- tornillos -->
+    <g fill="#e2e8f0"><circle cx="455" cy="460" r="4"/><circle cx="475" cy="468" r="4"/><circle cx="705" cy="460" r="4"/><circle cx="690" cy="470" r="4"/></g>
+  </g>
+
+  <!-- Herramientas ordenadas sobre mesa -->
+  <g>
+    <!-- porta destornilladores -->
+    <rect x="900" y="400" width="130" height="42" rx="6" fill="#164e63" stroke="#22d3ee"/>
+    <g stroke-linecap="round">
+      <line x1="920" y1="400" x2="915" y2="360" stroke="#e2e8f0" stroke-width="4"/><line x1="920" y1="365" x2="920" y2="350" stroke="#facc15" stroke-width="8"/>
+      <line x1="950" y1="400" x2="950" y2="355" stroke="#e2e8f0" stroke-width="4"/><line x1="950" y1="360" x2="950" y2="345" stroke="#22d3ee" stroke-width="8"/>
+      <line x1="980" y1="400" x2="985" y2="360" stroke="#e2e8f0" stroke-width="4"/><line x1="985" y1="365" x2="985" y2="350" stroke="#f472b6" stroke-width="8"/>
+      <line x1="1010" y1="400" x2="1015" y2="365" stroke="#e2e8f0" stroke-width="4"/><line x1="1015" y1="370" x2="1015" y2="355" stroke="#a3e635" stroke-width="8"/>
+    </g>
+    <!-- multímetro -->
+    <rect x="180" y="405" width="95" height="62" rx="10" fill="#b91c1c" stroke="#fecaca" stroke-width="2"/>
+    <rect x="195" y="418" width="65" height="22" rx="4" fill="#ecfeff"/>
+    <text x="205" y="434" font-size="13" font-weight="800" fill="#0f172a">12.4V</text>
+    <circle cx="227" cy="455" r="9" fill="#111827"/>
+    <!-- pinzas y cable -->
+    <path d="M300 455 Q350 430 395 460" fill="none" stroke="#facc15" stroke-width="5"/>
+    <path d="M305 465 Q355 485 410 462" fill="none" stroke="#22d3ee" stroke-width="5"/>
+  </g>
+
+  <text x="600" y="652" text-anchor="middle" font-size="13" fill="#64748b" letter-spacing="3">ILUSTRACIÓN VECTORIAL · ESCENA ADAPTADA · GENERACIÓN FOTORREALISTA NO DISPONIBLE</text>
+</svg>
