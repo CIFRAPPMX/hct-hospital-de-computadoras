@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Si publicas el sitio en un dominio propio, agrega aquí la URL del sitemap:
+# Sitemap: https://tudominio.com/sitemap.xml

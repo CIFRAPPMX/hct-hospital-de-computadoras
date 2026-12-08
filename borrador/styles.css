@@ -79,7 +79,13 @@ h1,h2,h3{font-family:var(--font-titulo);font-weight:900;line-height:1.02;letter-
 .hero__fig-cap{display:flex;justify-content:space-between;gap:1rem;padding:.55rem .8rem;border-bottom:1px solid var(--grafito);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 .hero__fig-cap i{font-style:normal;background:var(--grafito);color:#fff;padding:.05rem .45rem}
 
-/* Placeholders */
+/* Fotos reales (reemplazo de placeholders) */
+.foto-real{display:block;width:100%;height:auto;border-top:1px solid var(--grafito);background:var(--base)}
+.hero__fig .foto-real{border-top:1px solid var(--grafito)}
+.ficha__main .foto-real{margin-top:1rem;border:1px solid var(--grafito);border-radius:4px}
+.pc__foto .foto-real{height:100%;object-fit:cover;border-top:0;border-right:0}
+
+/* Placeholders (conservados por si se agregan más fotos) */
 .ph{margin:0}
 .ph-box{aspect-ratio:var(--ar,16/9);background:repeating-linear-gradient(45deg,#e9ebee 0 12px,#f4f5f7 12px 24px);border-top:1px solid var(--grafito);border-bottom:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.4rem;min-height:220px}
 .ph-tag{font:600 .75rem/1 var(--font-cuerpo);letter-spacing:.12em;color:#1B1E23;text-align:center;padding:0 1rem}

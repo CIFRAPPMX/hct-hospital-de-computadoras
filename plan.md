@@ -38,10 +38,12 @@ Ver inventario presentado al dueño el 2026-12-07 (aprobado). Resumen:
 - [x] Todos los placeholders con bloque PROMPT-IA completo
 - [x] Logos de marcas como placeholder con nombre, sin logos inventados
 - [x] Responsive 360px / 768px / 1280px (CSS con 3 breakpoints)
-- [ ] Intervención registrada abajo con fecha y firma (pendiente al entregar)
+- [x] Intervención registrada abajo con fecha y firma (2026-12-08 imágenes reales)
 
 ## Intervenciones
 - 2026-12-07 — Agente Muse Spark: inventario de datos presentado y aprobado (ámbar + carpeta `borrador/`). Firma: muse-spark.
 - 2026-12-07 — Agente Muse Spark: rediseño "banco de trabajo" entregado en `borrador/index.html` + `borrador/styles.css` + `borrador/script.js`. 5 placeholders img-* con PROMPT-IA, sección marcas sin inventar, faltantes como comentarios. Firma: muse-spark.
 - 2026-12-07 — Agente Muse Spark: publicado en `origin/borrador` (09f3eae) para revisión. `main` intacto (repo vacío, no se creó `main`). Revisar en /tree/borrador. Firma: muse-spark.
 - 2026-12-08 — Agente Muse Spark: revisión skill anti-IA en `borrador/`. Tipografías ok (Archivo+IBM Plex Sans), títulos a clamp(2.2rem–3rem), paleta estricta (#F4F5F7/#1B1E23/#E8890C/#D7DADF, fuera tintes #FFFAF0/#FDEEDE/#8FC97E/#F5C87E/#F0B45A), tabla licencias con scroll, figure anidado corregido, ★→4.9/5, breakpoints 1280/1024/768/640/360. `main` no tocado. Firma: muse-spark.
+- 2026-12-08 — Agente Muse Spark: actualización de imágenes en `borrador/` local (sin tocar `main`, sin push). Renombradas 8 fotos UUID→nombres reales en `assets/img/` y reemplazados los 8 `<figure class="ph">` por `<img class="foto-real">` con ALT del prompt. Ver lista abajo. Firma: muse-spark.
+- 2026-12-08 — Agente Muse Spark: carpeta `publicar/` autocontenida (index.html+styles.css+script.js+logo.png+favicon.svg+apple-touch-icon.png+og-image.png+robots.txt+404.html nuevo diseño+assets/img con 8 .jpg, rutas "../"→relativas, cero placeholders). Limpieza aprobada: borrado clon temporal y 8 PNG UUID (jpgs verificados y referenciados). GitHub Pages NUNCA se activó (API 404) → la página NO está publicada en ninguna URL; repo GitHub intacto a la espera de tu confirmación Netlify. Firma: muse-spark.
