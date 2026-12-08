@@ -107,8 +107,8 @@ También funciona al abrir `404.html` directamente desde el disco (`file://`).
 
 ## Notas técnicas
 
-- Tipografía Manrope desde Google Fonts, con fuentes del sistema como respaldo.
-- Paleta basada en el logo: azul marino, rojo y superficies claras.
+- Diseño "Expediente clínico": Bricolage Grotesque (títulos), Instrument Sans (texto) y JetBrains Mono (etiquetas), desde Google Fonts.
+- Paleta basada en el logo: papel cálido `#F5F2EC`, tinta azul `#14213A` y rojo de la cruz `#C8343A` como único acento.
 - Metadatos Open Graph, Twitter Card, favicon, `apple-touch-icon` y datos
   estructurados `ComputerStore` en JSON-LD.
 - Sin cookies propias, analítica ni rastreadores. El mapa incrustado de Google
