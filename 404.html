@@ -1,66 +1,24 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Página no encontrada | Hospital de Computadoras Tepatitlán</title>
-    <meta name="description" content="La página que buscas no existe o cambió de dirección. Vuelve al inicio de Hospital de Computadoras Tepatitlán.">
-    <meta name="robots" content="noindex, follow">
-    <meta name="theme-color" content="#040913">
-
-    <!--
-        Base para que los recursos funcionen aunque GitHub Pages muestre esta
-        página desde una URL inexistente. En un sitio de usuario u organización
-        (usuario.github.io) escribe "/". En un sitio de proyecto
-        (usuario.github.io/mi-repo/) escribe "/mi-repo/" o deja vacío para usar
-        la detección automática del primer segmento de la URL.
-    -->
-    <base id="site-base" href="/">
-    <script>
-        window.HCT_BASE = "";
-        (function () {
-            var base = document.getElementById("site-base");
-            var configured = window.HCT_BASE;
-            var detected = window.location.protocol === "file:" ? "./" : "";
-
-            if (!configured && !detected && /\.github\.io$/i.test(window.location.hostname)) {
-                var segments = window.location.pathname.split("/").filter(Boolean);
-                if (segments.length >= 2 && segments[0] !== "404.html") {
-                    detected = "/" + segments[0] + "/";
-                }
-            }
-
-            base.setAttribute("href", configured || detected || "/");
-        })();
-    </script>
-
-    <link rel="icon" href="favicon.svg" type="image/svg+xml">
-    <link rel="alternate icon" href="logo.png" type="image/png">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Página no encontrada | Hospital de Computadoras Tepatitlán</title>
+<meta name="description" content="La página que buscas no existe o cambió de dirección. Vuelve al inicio.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#1B1E23">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
-<body class="error-page">
-    <main class="error-card">
-        <a class="error-card__brand" href="index.html" aria-label="Hospital de Computadoras Tepatitlán, ir al inicio">
-            <img src="logo.png" alt="Hospital de Computadoras Tepatitlán" width="151" height="54">
-        </a>
-
-        <p class="eyebrow">Error 404</p>
-        <h1>Esta página se perdió en el taller</h1>
-        <p>
-            El enlace que abriste no existe o cambió de dirección. No pasa nada:
-            tu equipo sigue en buenas manos. Vuelve al inicio para conocer los
-            servicios, el horario y la ubicación del taller.
-        </p>
-
-        <div class="error-card__actions">
-            <a class="btn btn--primary" href="index.html">Volver al inicio</a>
-            <a class="btn btn--outline" href="index.html#contacto">Ver datos de contacto</a>
-        </div>
-    </main>
+<body>
+<main class="container" style="padding:4rem 0;max-width:40rem">
+<p class="eyebrow">Error 404</p>
+<h1 class="section-title">Esta página se perdió en el taller</h1>
+<p>El enlace que abriste no existe o cambió de dirección. Vuelve al inicio para ver servicios, horario y ubicación.</p>
+<p><a class="btn btn--acento" href="index.html">Volver al inicio</a> <a class="btn" href="index.html#contacto">Ver contacto</a></p>
+</main>
 </body>
 </html>

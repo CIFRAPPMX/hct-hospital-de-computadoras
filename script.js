@@ -1,7 +1,7 @@
 /* Hospital de Computadoras — borrador banco de trabajo (JS vanilla, sin dependencias) */
 (function () {
   "use strict";
-  var WHATSAPP_NUMBER = "5213333333333";
+  var WHATSAPP_NUMBER = "5213781074778";
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
   var prefersReduced = function () { return window.matchMedia("(prefers-reduced-motion: reduce)").matches; };
