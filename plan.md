@@ -43,3 +43,4 @@ Ver inventario presentado al dueño el 2026-12-07 (aprobado). Resumen:
 ## Intervenciones
 - 2026-12-07 — Agente Muse Spark: inventario de datos presentado y aprobado (ámbar + carpeta `borrador/`). Firma: muse-spark.
 - 2026-12-07 — Agente Muse Spark: rediseño "banco de trabajo" entregado en `borrador/index.html` + `borrador/styles.css` + `borrador/script.js`. 5 placeholders img-* con PROMPT-IA, sección marcas sin inventar, faltantes como comentarios. Firma: muse-spark.
+- 2026-12-07 — Agente Muse Spark: publicado en `origin/borrador` (09f3eae) para revisión. `main` intacto (repo vacío, no se creó `main`). Revisar en /tree/borrador. Firma: muse-spark.
